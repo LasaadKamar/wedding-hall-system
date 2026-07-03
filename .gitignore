@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+*.db
+*.log
+streamlit_log.txt
+.claude/settings.local.json
